@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/blog</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/blog-gl</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -409,7 +409,7 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/como-saber-si-mi-asesor-financiero-cobra-comisiones"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/como-saber-si-mi-asesor-financiero-cobra-comisiones-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/como-saber-si-mi-asesor-financiero-cobra-comisiones"/>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -418,7 +418,7 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/como-saber-si-mi-asesor-financiero-cobra-comisiones"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/como-saber-si-mi-asesor-financiero-cobra-comisiones-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/como-saber-si-mi-asesor-financiero-cobra-comisiones"/>
-    <lastmod>2026-10-17</lastmod>
+    <lastmod>2026-11-22</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -457,5 +457,23 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/que-hacer-con-una-herencia-galicia"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/que-hacer-con-una-herencia-galicia-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/que-hacer-con-una-herencia-galicia"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos-gl</loc>
+    <lastmod>2026-11-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos"/>
   </url>
 </urlset>
