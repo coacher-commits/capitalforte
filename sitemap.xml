@@ -129,7 +129,7 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/ahorrar-fiscalidad-gallega-a-favor"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/ahorrar-fiscalidad-gallega-a-favor-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/ahorrar-fiscalidad-gallega-a-favor"/>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -138,7 +138,7 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/ahorrar-fiscalidad-gallega-a-favor"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/ahorrar-fiscalidad-gallega-a-favor-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/ahorrar-fiscalidad-gallega-a-favor"/>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -458,7 +458,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/que-hacer-con-una-herencia-galicia</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/que-hacer-con-una-herencia-galicia"/>
@@ -467,7 +467,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/que-hacer-con-una-herencia-galicia-gl</loc>
-    <lastmod>2026-11-15</lastmod>
+    <lastmod>2026-12-06</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/que-hacer-con-una-herencia-galicia"/>
@@ -491,5 +491,23 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/como-leer-el-informe-anual-de-costes-y-gastos"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/donar-dinero-a-un-hijo-galicia</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/donar-dinero-a-un-hijo-galicia-gl</loc>
+    <lastmod>2026-12-06</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia"/>
   </url>
 </urlset>
