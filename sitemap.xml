@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/blog</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -168,7 +168,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/blog-gl</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
   </url>
@@ -216,7 +216,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/cuanto-cuesta-asesor-financiero</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -234,7 +234,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/cuanto-cuesta-asesor-financiero-gl</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -296,13 +296,13 @@
   </url>
   <url>
     <loc>https://nortecapital.es/merece-la-pena-pagar-asesor-financiero</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
   <url>
     <loc>https://nortecapital.es/merece-la-pena-pagar-asesor-financiero-gl</loc>
-    <lastmod>2026-10-24</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
@@ -509,5 +509,23 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/donar-dinero-a-un-hijo-galicia"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta-gl</loc>
+    <lastmod>2026-12-12</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/planificador-financiero-que-hace-y-cuanto-cuesta"/>
   </url>
 </urlset>
