@@ -1,38 +1,17 @@
 {
   "$schema": "https://openapi.vercel.sh/vercel.json",
-  "cleanUrls": true,
-  "trailingSlash": false,
-  "headers": [
+  "routes": [
     {
-      "source": "/assets/(.*)",
-      "headers": [
-        {
-          "key": "Cache-Control",
-          "value": "public, max-age=31536000, immutable"
-        }
-      ]
-    }
-  ],
-  "redirects": [
-    {
-      "source": "/asesor-financiero-registrado-cnmv",
-      "destination": "/preguntas-a-un-asesor-financiero-antes-de-contratarlo",
-      "permanent": true
+      "src": "/fuera-de-linea\\.html",
+      "dest": "/fuera-de-linea.html",
+      "status": 503,
+      "headers": { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store", "Retry-After": "86400" }
     },
     {
-      "source": "/asesor-financiero-registrado-cnmv.html",
-      "destination": "/preguntas-a-un-asesor-financiero-antes-de-contratarlo",
-      "permanent": true
-    },
-    {
-      "source": "/asesor-financiero-registrado-cnmv-gl",
-      "destination": "/preguntas-a-un-asesor-financiero-antes-de-contratarlo-gl",
-      "permanent": true
-    },
-    {
-      "source": "/asesor-financiero-registrado-cnmv-gl.html",
-      "destination": "/preguntas-a-un-asesor-financiero-antes-de-contratarlo-gl",
-      "permanent": true
+      "src": "/(.*)",
+      "dest": "/fuera-de-linea.html",
+      "status": 503,
+      "headers": { "X-Robots-Tag": "noindex, nofollow", "Cache-Control": "no-store", "Retry-After": "86400" }
     }
   ]
 }
