@@ -90,6 +90,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/comprar-piso-o-invertir-galicia</loc>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/comprar-piso-o-invertir-galicia"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/comprar-piso-o-invertir-galicia-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/comprar-piso-o-invertir-galicia"/>
@@ -99,6 +100,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/comprar-piso-o-invertir-galicia-gl</loc>
+    <lastmod>2026-12-26</lastmod>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/comprar-piso-o-invertir-galicia"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/comprar-piso-o-invertir-galicia-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/comprar-piso-o-invertir-galicia"/>
@@ -460,7 +462,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/que-hacer-con-una-herencia-galicia</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/que-hacer-con-una-herencia-galicia"/>
@@ -469,7 +471,7 @@
   </url>
   <url>
     <loc>https://nortecapital.es/que-hacer-con-una-herencia-galicia-gl</loc>
-    <lastmod>2026-12-19</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/que-hacer-con-una-herencia-galicia"/>
@@ -547,5 +549,23 @@
     <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/invertir-10000-euros-de-golpe-o-poco-a-poco"/>
     <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/invertir-10000-euros-de-golpe-o-poco-a-poco-gl"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/invertir-10000-euros-de-golpe-o-poco-a-poco"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/vender-casa-heredada-galicia-impuestos</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/vender-casa-heredada-galicia-impuestos"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/vender-casa-heredada-galicia-impuestos-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/vender-casa-heredada-galicia-impuestos"/>
+  </url>
+  <url>
+    <loc>https://nortecapital.es/vender-casa-heredada-galicia-impuestos-gl</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <xhtml:link rel="alternate" hreflang="es-ES" href="https://nortecapital.es/vender-casa-heredada-galicia-impuestos"/>
+    <xhtml:link rel="alternate" hreflang="gl-ES" href="https://nortecapital.es/vender-casa-heredada-galicia-impuestos-gl"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://nortecapital.es/vender-casa-heredada-galicia-impuestos"/>
   </url>
 </urlset>
